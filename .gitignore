@@ -6,11 +6,9 @@ __pycache__/
 
 # Virtual environments
 venv/
-.env
 .venv/
 
 # IDE / Editor
-.vscode/
 .idea/
 
 # OS files
@@ -30,3 +28,5 @@ dist/
 
 # All json files
 *.json
+config.bat
+node_modules
